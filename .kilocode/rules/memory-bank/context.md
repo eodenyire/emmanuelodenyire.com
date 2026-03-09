@@ -86,3 +86,4 @@ export async function GET() {
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-03-09 | Built full professional personal website for Emmanuel Odenyire Anyira |
+| 2026-03-09 | Updated all components with accurate CV data: full work history (6 roles), education (MSc Financial Engineering + MSc Data Science + BSc Informatics), comprehensive skills/certifications, phone/email in Contact |

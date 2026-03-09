@@ -3,11 +3,11 @@
 import { useEffect, useState } from "react";
 
 const roles = [
-  "Advanced Risk Data Analytics Manager",
+  "Risk Data Analytics & Model Risk Manager",
   "Data Engineer & Architect",
-  "MSc Data Science Candidate",
-  "FinTech Innovator",
-  "Open Source Contributor",
+  "MSc Financial Engineering Candidate",
+  "Quantitative Finance Specialist",
+  "FinTech Innovator & Open Source Contributor",
 ];
 
 type TypewriterState = {
@@ -105,12 +105,12 @@ export default function Hero() {
 
         {/* Description */}
         <p className="max-w-2xl mx-auto text-slate-400 text-base sm:text-lg leading-relaxed mb-10">
-          Advanced Risk Data Analytics &amp; Model Risks Manager at{" "}
+          Risk Data Analytics &amp; Model Risk Manager at{" "}
           <span className="text-cyan-400 font-semibold">
             Equity Group Holdings PLC
           </span>
           . Building Africa&apos;s financial future through data-driven insights,
-          scalable data pipelines, and innovative FinTech solutions from{" "}
+          scalable ETL pipelines, and innovative FinTech solutions from{" "}
           <span className="text-slate-300">Nairobi, Kenya 🇰🇪</span>.
         </p>
 
@@ -145,8 +145,8 @@ export default function Hero() {
         <div className="mt-16 grid grid-cols-3 gap-8 max-w-lg mx-auto">
           {[
             { value: "1900+", label: "Repositories" },
-            { value: "5+", label: "Years Experience" },
-            { value: "109+", label: "GitHub Followers" },
+            { value: "10+", label: "Years Experience" },
+            { value: "30+", label: "Certifications" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-2xl sm:text-3xl font-bold text-cyan-400">

@@ -14,11 +14,12 @@ export default function About() {
           <div className="space-y-6">
             <p className="text-slate-400 leading-relaxed text-base sm:text-lg">
               I&apos;m <span className="text-white font-semibold">Emmanuel Odenyire Anyira</span>,
-              a passionate data professional based in{" "}
+              an Advanced Risk Data Analytics &amp; Model Risk Manager with deep technical roots in
+              Data Engineering and Systems Design based in{" "}
               <span className="text-cyan-400">Nairobi, Kenya</span>. I currently
               serve as the{" "}
               <span className="text-white font-semibold">
-                Advanced Risk Data Analytics and Model Risks Manager
+                Risk Data Analytics &amp; Model Risk Manager
               </span>{" "}
               at{" "}
               <span className="text-cyan-400 font-semibold">
@@ -28,19 +29,21 @@ export default function About() {
             </p>
 
             <p className="text-slate-400 leading-relaxed">
-              I&apos;m currently pursuing my{" "}
+              I have extensive expertise in architecting high-performance ETL pipelines and
+              regulatory data frameworks using{" "}
               <span className="text-white font-semibold">
-                MSc in Data Science
-              </span>{" "}
-              at the Cooperative University of Kenya, deepening my expertise in
-              machine learning, statistical modeling, and advanced analytics.
+                Apache NiFi, Kafka, Databricks, Spark, and Python
+              </span>
+              . I bridge the gap between complex technical infrastructure and financial risk
+              management, building scalable systems that drive compliance (Basel), model
+              governance, and enterprise-wide decision-making.
             </p>
 
             <p className="text-slate-400 leading-relaxed">
               My passion lies at the intersection of{" "}
               <span className="text-cyan-400">big data engineering</span>,{" "}
               <span className="text-cyan-400">financial technology</span>, and{" "}
-              <span className="text-cyan-400">risk analytics</span>. I build
+              <span className="text-cyan-400">quantitative risk analytics</span>. I build
               scalable data pipelines, real-time streaming systems, and
               data-driven solutions that power Africa&apos;s financial ecosystem.
             </p>
@@ -58,9 +61,9 @@ export default function About() {
               {[
                 { label: "Location", value: "Nairobi, Kenya 🇰🇪" },
                 { label: "Current Role", value: "Risk Data Analytics Manager" },
-                { label: "Education", value: "MSc Data Science (In Progress)" },
+                { label: "Phone", value: "+254716478835" },
+                { label: "Email", value: "eodenyire@gmail.com" },
                 { label: "Status", value: "Open to Opportunities ✅" },
-                { label: "Twitter", value: "@odenyire" },
                 { label: "GitHub", value: "@eodenyire" },
               ].map((fact) => (
                 <div key={fact.label} className="flex gap-2">
@@ -84,23 +87,34 @@ export default function About() {
               <div className="space-y-4">
                 <div className="border-l-2 border-cyan-500/50 pl-4">
                   <div className="text-white font-medium text-sm">
+                    MSc Financial Engineering
+                  </div>
+                  <div className="text-cyan-400 text-sm">
+                    WorldQuant University
+                  </div>
+                  <div className="text-slate-500 text-xs mt-1">
+                    2025 – 2026 · Stochastic Modeling, Monte Carlo, Algorithmic Trading
+                  </div>
+                </div>
+                <div className="border-l-2 border-cyan-500/30 pl-4">
+                  <div className="text-white font-medium text-sm">
                     MSc Data Science
                   </div>
                   <div className="text-cyan-400 text-sm">
-                    Cooperative University of Kenya
+                    The Cooperative University of Kenya
                   </div>
                   <div className="text-slate-500 text-xs mt-1">
-                    In Progress · Graduate Student
+                    2024 – 2026 · Thesis: ML-Driven Alpha Model for NSE
                   </div>
                 </div>
                 <div className="border-l-2 border-slate-700 pl-4">
                   <div className="text-white font-medium text-sm">
-                    Bachelor&apos;s Degree
+                    BSc Informatics
                   </div>
                   <div className="text-slate-400 text-sm">
-                    Computer Science / Information Technology
+                    Moi University
                   </div>
-                  <div className="text-slate-500 text-xs mt-1">Completed</div>
+                  <div className="text-slate-500 text-xs mt-1">2011 – 2014 · Completed</div>
                 </div>
               </div>
             </div>
@@ -119,9 +133,11 @@ export default function About() {
                   "Big Data",
                   "Real-time Streaming",
                   "Model Risk Management",
-                  "Financial Technology",
+                  "Quantitative Finance",
                   "Data Architecture",
                   "Open Banking",
+                  "Basel Framework",
+                  "Algorithmic Trading",
                 ].map((area) => (
                   <span
                     key={area}

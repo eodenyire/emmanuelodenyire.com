@@ -1,15 +1,15 @@
 const skillCategories = [
   {
-    category: "Data Engineering",
+    category: "Data Engineering & ETL",
     icon: "⚙️",
     color: "cyan",
     skills: [
-      { name: "Apache Spark", level: 90 },
+      { name: "Apache NiFi", level: 92 },
       { name: "Apache Kafka", level: 88 },
-      { name: "Apache Airflow", level: 82 },
-      { name: "dbt (Data Build Tool)", level: 78 },
-      { name: "Apache Flink", level: 72 },
-      { name: "Spring Boot", level: 75 },
+      { name: "Apache Airflow", level: 90 },
+      { name: "Apache Spark", level: 90 },
+      { name: "Apache Flink", level: 78 },
+      { name: "dbt (Data Build Tool)", level: 80 },
     ],
   },
   {
@@ -17,64 +17,64 @@ const skillCategories = [
     icon: "💻",
     color: "blue",
     skills: [
-      { name: "Python", level: 95 },
-      { name: "SQL", level: 92 },
-      { name: "Java", level: 78 },
-      { name: "Scala", level: 72 },
-      { name: "JavaScript/TypeScript", level: 70 },
-      { name: "Bash/Shell", level: 80 },
+      { name: "Python (Advanced)", level: 95 },
+      { name: "SQL", level: 93 },
+      { name: "Shell Scripting", level: 82 },
+      { name: "JavaScript", level: 72 },
+      { name: "R", level: 70 },
+      { name: "C", level: 65 },
     ],
   },
   {
-    category: "Data Science & ML",
-    icon: "🤖",
-    color: "violet",
+    category: "Big Data & Distributed",
+    icon: "🔥",
+    color: "orange",
     skills: [
-      { name: "Machine Learning", level: 88 },
-      { name: "Statistical Modeling", level: 85 },
-      { name: "Risk Modeling", level: 90 },
-      { name: "TensorFlow / PyTorch", level: 72 },
-      { name: "Scikit-learn", level: 85 },
-      { name: "Data Visualization", level: 82 },
+      { name: "Databricks", level: 85 },
+      { name: "Hadoop Ecosystem", level: 82 },
+      { name: "Apache Hive", level: 80 },
+      { name: "Apache Doris", level: 72 },
+      { name: "Kafka Streaming", level: 88 },
+      { name: "Spark Streaming", level: 85 },
     ],
   },
   {
-    category: "Cloud & Infrastructure",
+    category: "Cloud Platforms",
     icon: "☁️",
     color: "emerald",
     skills: [
-      { name: "AWS", level: 78 },
+      { name: "Microsoft Azure", level: 85 },
+      { name: "AWS", level: 82 },
       { name: "Google Cloud Platform", level: 72 },
-      { name: "Docker / Kubernetes", level: 75 },
-      { name: "Terraform", level: 65 },
-      { name: "CI/CD Pipelines", level: 78 },
-      { name: "Linux / Unix", level: 85 },
+      { name: "Oracle Cloud", level: 68 },
+      { name: "Docker / Kubernetes", level: 78 },
+      { name: "Terraform", level: 70 },
     ],
   },
   {
     category: "Databases & Storage",
     icon: "🗄️",
-    color: "orange",
+    color: "violet",
     skills: [
-      { name: "PostgreSQL", level: 88 },
-      { name: "MySQL", level: 85 },
-      { name: "MongoDB", level: 78 },
-      { name: "Redis", level: 72 },
-      { name: "Elasticsearch", level: 70 },
-      { name: "Data Warehousing", level: 85 },
+      { name: "PostgreSQL / MySQL", level: 90 },
+      { name: "Snowflake", level: 82 },
+      { name: "MongoDB", level: 80 },
+      { name: "Cassandra", level: 75 },
+      { name: "Neo4j", level: 72 },
+      { name: "Oracle / MSSQL", level: 78 },
     ],
   },
   {
-    category: "FinTech & Domain",
-    icon: "💰",
+    category: "Risk & Quantitative Finance",
+    icon: "📈",
     color: "yellow",
     skills: [
-      { name: "Risk Analytics", level: 92 },
-      { name: "Model Risk Management", level: 90 },
-      { name: "Open Banking / APIs", level: 82 },
-      { name: "Financial Modeling", level: 85 },
-      { name: "Regulatory Compliance", level: 80 },
-      { name: "Credit Risk", level: 88 },
+      { name: "Model Risk Management", level: 92 },
+      { name: "Basel Framework", level: 90 },
+      { name: "Value at Risk (VaR)", level: 88 },
+      { name: "Monte Carlo Simulations", level: 85 },
+      { name: "Stochastic Modeling", level: 82 },
+      { name: "Credit & Market Risk", level: 88 },
     ],
   },
 ];
@@ -89,12 +89,48 @@ const colorMap: Record<string, { bar: string; badge: string }> = {
 };
 
 const tools = [
-  "Apache Spark", "Apache Kafka", "Python", "SQL", "Java", "Scala",
-  "TensorFlow", "PyTorch", "Scikit-learn", "PostgreSQL", "MongoDB",
-  "Redis", "Docker", "Kubernetes", "AWS", "GCP", "Airflow", "dbt",
-  "Elasticsearch", "Terraform", "Git", "Linux", "Spring Boot", "FastAPI",
-  "Pandas", "NumPy", "Matplotlib", "Tableau", "Power BI", "Jupyter",
+  // ETL & Data Engineering
+  "Apache NiFi", "Apache Kafka", "Apache Airflow", "Apache Spark", "Apache Flink",
+  "Talend", "Informatica PowerCenter", "Azure Data Factory", "Azure Synapse",
+  // Big Data
+  "Databricks", "Hadoop", "Apache Hive", "Apache Doris", "dbt",
+  // Cloud
+  "AWS", "Microsoft Azure", "GCP", "Snowflake",
+  // Programming
+  "Python", "SQL", "R", "Shell Scripting", "JavaScript",
+  // Databases
+  "PostgreSQL", "MySQL", "MongoDB", "Cassandra", "Neo4j", "Redis", "Oracle",
+  // BI & Visualization
+  "Power BI", "Tableau", "Qlik Sense", "Apache Superset", "Grafana", "Prometheus",
+  // DevOps
+  "Docker", "Kubernetes", "Terraform", "Git", "CI/CD", "Azure DevOps",
+  // ML & Analytics
+  "Scikit-learn", "TensorFlow", "PyTorch", "Pandas", "NumPy", "Jupyter",
+  // Governance
+  "Apache Atlas", "Open Metadata",
 ];
+
+const certifications = [
+  { name: "AWS 8X Certified", detail: "Cloud Practitioner, Solutions Architect Prof, Security, ML, Database, Data Analytics, DevOps", color: "orange" },
+  { name: "CompTIA 4X Certified", detail: "Data+, DataSys+, Network+, PenTest+", color: "red" },
+  { name: "Cisco 4X Certified", detail: "DevNet Associate, CyberOps Associate, CCNA, CCNA Security", color: "blue" },
+  { name: "Microsoft 4X Certified", detail: "AZ-305, AZ-400, MS-720, SC-100", color: "cyan" },
+  { name: "Linux Foundation 4X", detail: "CTAD, PCA, LFCS, LFCT", color: "yellow" },
+  { name: "IBM Technical Advocate", detail: "Cloud v3", color: "violet" },
+  { name: "Oracle Certified", detail: "Autonomous Database Cloud 2022 Professional", color: "emerald" },
+  { name: "Neo4j 2X Certified", detail: "Neo4j Certified Professional", color: "green" },
+];
+
+const certColorMap: Record<string, string> = {
+  orange: "bg-orange-500/10 border-orange-500/20 text-orange-400",
+  red: "bg-red-500/10 border-red-500/20 text-red-400",
+  blue: "bg-blue-500/10 border-blue-500/20 text-blue-400",
+  cyan: "bg-cyan-500/10 border-cyan-500/20 text-cyan-400",
+  yellow: "bg-yellow-500/10 border-yellow-500/20 text-yellow-400",
+  violet: "bg-violet-500/10 border-violet-500/20 text-violet-400",
+  emerald: "bg-emerald-500/10 border-emerald-500/20 text-emerald-400",
+  green: "bg-green-500/10 border-green-500/20 text-green-400",
+};
 
 export default function Skills() {
   return (
@@ -146,7 +182,7 @@ export default function Skills() {
         </div>
 
         {/* Tools & Technologies cloud */}
-        <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-8">
+        <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-8 mb-10">
           <h3 className="text-white font-semibold mb-6 text-center">
             Tools & Technologies I Work With
           </h3>
@@ -158,6 +194,24 @@ export default function Skills() {
               >
                 {tool}
               </span>
+            ))}
+          </div>
+        </div>
+
+        {/* Certifications */}
+        <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-8">
+          <h3 className="text-white font-semibold mb-6 text-center flex items-center justify-center gap-2">
+            <span>🏆</span> Active Certifications
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {certifications.map((cert) => (
+              <div
+                key={cert.name}
+                className={`px-4 py-3 border rounded-lg ${certColorMap[cert.color]}`}
+              >
+                <div className="font-semibold text-sm">{cert.name}</div>
+                <div className="text-xs opacity-75 mt-1">{cert.detail}</div>
+              </div>
             ))}
           </div>
         </div>
